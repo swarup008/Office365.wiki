@@ -60,7 +60,7 @@
 |58|ToDo|[ToDo Help & Learning](https://support.microsoft.com/en-us/todo)|#Documentation|
 |59|ToDo|[ToDo Video Training](https://support.microsoft.com/en-us/office/create-and-share-lists-4e5aeac6-8649-4813-aae5-2c2ddea2f292)|#Video;#Documentation|
 |60|VBA|[VBA Documentation](https://docs.microsoft.com/en-us/office/vba/api/overview/)|#Documentation|
-|61|0000|[Visio Training](https://support.microsoft.com/en-us/office/visio-training-e058bcfa-1d90-4653-afc6-e84d54cf94a6)|#Documentation|
+|61|Visio|[Visio Training](https://support.microsoft.com/en-us/office/visio-training-e058bcfa-1d90-4653-afc6-e84d54cf94a6)|#Documentation|
 |62|Visio|[Visio Help & Learning](https://support.microsoft.com/en-us/visio)|#Documentation|
 |63|WhiteBoard|[Microsoft Whiteboard Help](https://support.microsoft.com/en-us/office/microsoft-whiteboard-help-d236aef8-fcdf-4b5e-b5d7-7f157461e920)|#Documentation|
 |64|Windows|[Laptop Touchpad Gestures](https://support.microsoft.com/en-in/help/4027871/windows-10-touchpad-gestures)|#Tips|
